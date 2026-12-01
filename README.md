@@ -11,6 +11,8 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ## Project Structure
 ```
 Tailwind-Example-Page/
+└─Project-Photos        # Screenshots of the project deployment on Vercel for easy reference
+├    └─ Reference_Image.png
 └─gallery/              # Gallery images used on the page.
 ├    ├─ image1.jpg
 ├    ├─ image2.jpg
